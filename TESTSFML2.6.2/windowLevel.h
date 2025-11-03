@@ -1,2 +1,2 @@
 #pragma once
-void Level();
+void Level(int i);

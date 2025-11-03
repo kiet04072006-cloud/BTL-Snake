@@ -6,6 +6,7 @@
 #include "volume.h"
 #include "select.h"
 #include "windowSinglee.h"
+#include "Start2.h "
 using namespace sf;
 using namespace std;
 
@@ -52,9 +53,7 @@ void playGame() {
                     int pick = modeMenu.MainMenuPressed();
                     if (pick == 0) {
                         Play.setVisible(false);
-
                         Single();
-
                         Play.setVisible(true);
                         Play.requestFocus();
                         Play.clear();
@@ -63,7 +62,15 @@ void playGame() {
                         Play.display();
                     }
                     if (pick == 1) {
-                        // thêm code phần Multiple vào đây
+                        Play.setVisible(false);
+                        Start();
+                        Play.setVisible(true);
+                        Play.requestFocus();
+                        Play.clear();
+                        Play.draw(nen2);
+                        modeMenu.draw(Play);
+                        Play.display();
+                        
                     }
                     Play.close();
                 }

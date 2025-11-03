@@ -5,11 +5,15 @@
 #include "windowLevel.h" // để liên kết đúng hàm
 #include "Levelmenu.h"
 #include "volume.h"
-
+#include "Game1.h"
+#include"Game2.h"
+#include"Start1.h"
+#include"Game3.h"
 using namespace sf;
 using namespace std;
 
-void Level() {
+void Level(int i) {
+    int Map = i;
     RenderWindow LevelWindow(VideoMode(920, 720), "Level", Style::Default);
 
     SoundBuffer nhac;
@@ -53,7 +57,21 @@ void Level() {
                     int pick = capdo.LevelPressed();
                     if (pick == 0) {
                         LevelWindow.setVisible(false);
-                        ShowMap1();
+                        if (Map == 0) {
+                            Game1 game1;
+							game1.setStartspeed(0.15f);
+                            Start1();
+                        }
+                        if (Map == 1) {
+                            Game2 game2;
+                            game2.setStartspeed(0.15f);
+                            Start2();
+                        }
+                        if(Map == 2){
+                            Game3 game3;
+                            game3.setStartspeed(0.15f);
+                            Start3();
+						}
                         LevelWindow.setVisible(true);
                         LevelWindow.requestFocus();
                         LevelWindow.clear();
@@ -63,7 +81,21 @@ void Level() {
                     }
                     if (pick == 1) {
                         LevelWindow.setVisible(false);
-                        ShowMap2();
+                        if (Map == 0) {
+                            Game1 game1;
+                            game1.setStartspeed(0.12f);
+                            Start1();
+                        }
+                        if (Map == 1) {
+                            Game2 game2;
+                            game2.setStartspeed(0.12f);
+                            Start2();
+                        }
+                        if (Map == 2) {
+                            Game3 game3;
+                            game3.setStartspeed(0.12f);
+                            Start3();
+                        }
                         LevelWindow.setVisible(true);
                         LevelWindow.requestFocus();
                         LevelWindow.clear();
@@ -73,7 +105,21 @@ void Level() {
                     }
                     if (pick == 2) {
                         LevelWindow.setVisible(false);
-                        ShowMap3();
+                        if (Map == 0) {
+                            Game1 game1;
+                            game1.setStartspeed(0.08f);
+                            Start1();
+                        }
+                        if (Map == 1) {
+                            Game2 game2;
+                            game2.setStartspeed(0.08f);
+                            Start2();
+                        }
+                        if(Map == 2) {
+                            Game3 game3;
+                            game3.setStartspeed(0.08f);
+                            Start3();
+						}
                         LevelWindow.setVisible(true);
                         LevelWindow.requestFocus();
                         LevelWindow.clear();

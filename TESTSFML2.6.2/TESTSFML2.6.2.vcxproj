@@ -103,12 +103,12 @@
       <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp17</LanguageStandard>
-      <AdditionalIncludeDirectories>C:\sfml\TESTSFML2.6.2\thuvien\include;C:\Users\leman\Downloads\SFML-2.6.2-windows-vc17-64-bit\SFML-2.6.2\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\C++\SFML-2.6.2\include;C:\sfml\TESTSFML2.6.2\thuvien\include;C:\Users\leman\Downloads\SFML-2.6.2-windows-vc17-64-bit\SFML-2.6.2\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
-      <AdditionalLibraryDirectories>C:\sfml\TESTSFML2.6.2\thuvien\lib;C:\Users\leman\Downloads\SFML-2.6.2-windows-vc17-64-bit\SFML-2.6.2\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalLibraryDirectories>C:\C++\SFML-2.6.2\lib;C:\sfml\TESTSFML2.6.2\thuvien\lib;C:\Users\leman\Downloads\SFML-2.6.2-windows-vc17-64-bit\SFML-2.6.2\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <AdditionalDependencies>sfml-graphics-d.lib;sfml-window-d.lib;sfml-audio-d.lib;sfml-network-d.lib;sfml-system-d.lib;%(AdditionalDependencies)</AdditionalDependencies>
     </Link>
   </ItemDefinitionGroup>
@@ -132,7 +132,15 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="credit.cpp" />
+    <ClCompile Include="Game1.cpp" />
+    <ClCompile Include="Game2.cpp" />
+    <ClCompile Include="Game3.cpp" />
+    <ClCompile Include="Gamemulti.cpp" />
     <ClCompile Include="Levelmenu.cpp" />
+    <ClCompile Include="Map1.cpp" />
+    <ClCompile Include="Map2.cpp" />
+    <ClCompile Include="Map3.cpp" />
+    <ClCompile Include="Mapmulti.cpp" />
     <ClCompile Include="mapwindow.cpp" />
     <ClCompile Include="Menu.cpp" />
     <ClCompile Include="play.cpp" />
@@ -141,14 +149,22 @@
     <ClCompile Include="settingwindow.cpp" />
     <ClCompile Include="main.cpp" />
     <ClCompile Include="singlemenu.cpp" />
+    <ClCompile Include="Start1.cpp" />
+    <ClCompile Include="Start2.cpp" />
     <ClCompile Include="volume.cpp" />
     <ClCompile Include="windowLevel.cpp" />
     <ClCompile Include="windowSinglee.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="animation.h" />
     <ClInclude Include="credit.h" />
+    <ClInclude Include="Game2.h" />
+    <ClInclude Include="Game3.h" />
+    <ClInclude Include="Gamemulti.h" />
     <ClInclude Include="Levelmenu.h" />
+    <ClInclude Include="Map1.h" />
+    <ClInclude Include="Map2.h" />
+    <ClInclude Include="Map3.h" />
+    <ClInclude Include="Mapmulti.h" />
     <ClInclude Include="mapwindow.h" />
     <ClInclude Include="Menu.h" />
     <ClInclude Include="play.h" />
@@ -156,9 +172,14 @@
     <ClInclude Include="settingmenu.h" />
     <ClInclude Include="settingwindow.h" />
     <ClInclude Include="singlemenu.h" />
+    <ClInclude Include="Start1.h" />
+    <ClInclude Include="Start2.h" />
     <ClInclude Include="volume.h" />
     <ClInclude Include="windowLevel.h" />
     <ClInclude Include="windowSinglee.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Game1.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

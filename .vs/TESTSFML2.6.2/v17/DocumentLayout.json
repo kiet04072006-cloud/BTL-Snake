@@ -1,26 +1,86 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\clone\\snakereal\\ua\\",
+  "WorkspaceRootPath": "C:\\C\u002B\u002B\\Menu\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|C:\\clone\\snakereal\\ua\\TESTSFML2.6.2\\credit.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|solutionrelative:TESTSFML2.6.2\\credit.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Gamemulti.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|solutionrelative:TESTSFML2.6.2\\Gamemulti.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|C:\\clone\\snakereal\\ua\\TESTSFML2.6.2\\volume.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|solutionrelative:TESTSFML2.6.2\\volume.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Mapmulti.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|solutionrelative:TESTSFML2.6.2\\Mapmulti.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|C:\\clone\\snakereal\\ua\\TESTSFML2.6.2\\play.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Mapmulti.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|solutionrelative:TESTSFML2.6.2\\Mapmulti.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Gamemulti.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|solutionrelative:TESTSFML2.6.2\\Gamemulti.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\windowSinglee.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|solutionrelative:TESTSFML2.6.2\\windowSinglee.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Start2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|solutionrelative:TESTSFML2.6.2\\Start2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\play.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|solutionrelative:TESTSFML2.6.2\\play.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|C:\\clone\\snakereal\\ua\\TESTSFML2.6.2\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Map1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|solutionrelative:TESTSFML2.6.2\\Map1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Start2.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|solutionrelative:TESTSFML2.6.2\\Start2.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Map1.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|solutionrelative:TESTSFML2.6.2\\Map1.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Game2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|solutionrelative:TESTSFML2.6.2\\Game2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\mapwindow.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|solutionrelative:TESTSFML2.6.2\\mapwindow.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Game1.h||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|solutionrelative:TESTSFML2.6.2\\Game1.h||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Game1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|solutionrelative:TESTSFML2.6.2\\Game1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Start1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|solutionrelative:TESTSFML2.6.2\\Start1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Start1.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|solutionrelative:TESTSFML2.6.2\\Start1.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\windowSinglee.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|solutionrelative:TESTSFML2.6.2\\windowSinglee.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\mapwindow.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|solutionrelative:TESTSFML2.6.2\\mapwindow.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|solutionrelative:TESTSFML2.6.2\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|C:\\clone\\snakereal\\ua\\TESTSFML2.6.2\\settingwindow.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|solutionrelative:TESTSFML2.6.2\\settingwindow.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\play.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8B696FDA-8EB6-4590-A427-4C7744C5B83B}|TESTSFML2.6.2\\TESTSFML2.6.2.vcxproj|solutionrelative:TESTSFML2.6.2\\play.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,79 +90,285 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 10,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 18,
               "Title": "main.cpp",
-              "DocumentMoniker": "C:\\clone\\snakereal\\ua\\TESTSFML2.6.2\\main.cpp",
+              "DocumentMoniker": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\main.cpp",
               "RelativeDocumentMoniker": "TESTSFML2.6.2\\main.cpp",
-              "ToolTip": "C:\\clone\\snakereal\\ua\\TESTSFML2.6.2\\main.cpp",
+              "ToolTip": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\main.cpp",
               "RelativeToolTip": "TESTSFML2.6.2\\main.cpp",
-              "ViewState": "AgIAACcAAAAAAAAAAAAAAEUAAAAyAAAAAAAAAA==",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAEcAAABLAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-10-31T15:56:36.164Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "play.cpp",
+              "DocumentMoniker": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\play.cpp",
+              "RelativeDocumentMoniker": "TESTSFML2.6.2\\play.cpp",
+              "ToolTip": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\play.cpp",
+              "RelativeToolTip": "TESTSFML2.6.2\\play.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-01T08:02:22.182Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "windowSinglee.h",
+              "DocumentMoniker": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\windowSinglee.h",
+              "RelativeDocumentMoniker": "TESTSFML2.6.2\\windowSinglee.h",
+              "ToolTip": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\windowSinglee.h",
+              "RelativeToolTip": "TESTSFML2.6.2\\windowSinglee.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-02T20:21:35.551Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "windowSinglee.cpp",
+              "DocumentMoniker": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\windowSinglee.cpp",
+              "RelativeDocumentMoniker": "TESTSFML2.6.2\\windowSinglee.cpp",
+              "ToolTip": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\windowSinglee.cpp",
+              "RelativeToolTip": "TESTSFML2.6.2\\windowSinglee.cpp",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAEEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-02T20:21:43.187Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Map1.h",
+              "DocumentMoniker": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Map1.h",
+              "RelativeDocumentMoniker": "TESTSFML2.6.2\\Map1.h",
+              "ToolTip": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Map1.h",
+              "RelativeToolTip": "TESTSFML2.6.2\\Map1.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-02T20:32:45.545Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Map1.cpp",
+              "DocumentMoniker": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Map1.cpp",
+              "RelativeDocumentMoniker": "TESTSFML2.6.2\\Map1.cpp",
+              "ToolTip": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Map1.cpp",
+              "RelativeToolTip": "TESTSFML2.6.2\\Map1.cpp",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAkwEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-02T20:33:04.91Z",
               "IsPinned": true,
               "EditorCaption": ""
             },
             {
               "$type": "Bookmark",
-              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
             },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "credit.cpp",
-              "DocumentMoniker": "C:\\clone\\snakereal\\ua\\TESTSFML2.6.2\\credit.cpp",
-              "RelativeDocumentMoniker": "TESTSFML2.6.2\\credit.cpp",
-              "ToolTip": "C:\\clone\\snakereal\\ua\\TESTSFML2.6.2\\credit.cpp",
-              "RelativeToolTip": "TESTSFML2.6.2\\credit.cpp",
-              "ViewState": "AgIAAC4AAAAAAAAAAAAAAGgAAAAJAAAAAAAAAA==",
+              "Title": "Gamemulti.cpp",
+              "DocumentMoniker": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Gamemulti.cpp",
+              "RelativeDocumentMoniker": "TESTSFML2.6.2\\Gamemulti.cpp",
+              "ToolTip": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Gamemulti.cpp",
+              "RelativeToolTip": "TESTSFML2.6.2\\Gamemulti.cpp",
+              "ViewState": "AgIAABsAAAAAAAAAAAAiwEAAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2025-11-01T16:08:19.063Z",
+              "WhenOpened": "2025-11-03T15:12:10.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Mapmulti.h",
+              "DocumentMoniker": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Mapmulti.h",
+              "RelativeDocumentMoniker": "TESTSFML2.6.2\\Mapmulti.h",
+              "ToolTip": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Mapmulti.h",
+              "RelativeToolTip": "TESTSFML2.6.2\\Mapmulti.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-03T16:09:54.483Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "volume.cpp",
-              "DocumentMoniker": "C:\\clone\\snakereal\\ua\\TESTSFML2.6.2\\volume.cpp",
-              "RelativeDocumentMoniker": "TESTSFML2.6.2\\volume.cpp",
-              "ToolTip": "C:\\clone\\snakereal\\ua\\TESTSFML2.6.2\\volume.cpp",
-              "RelativeToolTip": "TESTSFML2.6.2\\volume.cpp",
-              "ViewState": "AgIAADkAAAAAAAAAAAAAAFQAAAAwAAAAAAAAAA==",
+              "Title": "Mapmulti.cpp",
+              "DocumentMoniker": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Mapmulti.cpp",
+              "RelativeDocumentMoniker": "TESTSFML2.6.2\\Mapmulti.cpp",
+              "ToolTip": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Mapmulti.cpp",
+              "RelativeToolTip": "TESTSFML2.6.2\\Mapmulti.cpp",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2025-11-01T16:07:28.96Z",
+              "WhenOpened": "2025-11-03T16:09:41.692Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "settingwindow.cpp",
-              "DocumentMoniker": "C:\\clone\\snakereal\\ua\\TESTSFML2.6.2\\settingwindow.cpp",
-              "RelativeDocumentMoniker": "TESTSFML2.6.2\\settingwindow.cpp",
-              "ToolTip": "C:\\clone\\snakereal\\ua\\TESTSFML2.6.2\\settingwindow.cpp",
-              "RelativeToolTip": "TESTSFML2.6.2\\settingwindow.cpp",
-              "ViewState": "AgIAADAAAAAAAAAAAAAAADoAAAAoAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "Start2.cpp",
+              "DocumentMoniker": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Start2.cpp",
+              "RelativeDocumentMoniker": "TESTSFML2.6.2\\Start2.cpp",
+              "ToolTip": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Start2.cpp",
+              "RelativeToolTip": "TESTSFML2.6.2\\Start2.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2025-11-01T16:02:44.52Z"
+              "WhenOpened": "2025-11-03T15:05:06.964Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "play.cpp",
-              "DocumentMoniker": "C:\\clone\\snakereal\\ua\\TESTSFML2.6.2\\play.cpp",
-              "RelativeDocumentMoniker": "TESTSFML2.6.2\\play.cpp",
-              "ToolTip": "C:\\clone\\snakereal\\ua\\TESTSFML2.6.2\\play.cpp",
-              "RelativeToolTip": "TESTSFML2.6.2\\play.cpp",
-              "ViewState": "AgIAABUAAAAAAAAAAAAAACUAAAAlAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "Gamemulti.h",
+              "DocumentMoniker": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Gamemulti.h",
+              "RelativeDocumentMoniker": "TESTSFML2.6.2\\Gamemulti.h",
+              "ToolTip": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Gamemulti.h",
+              "RelativeToolTip": "TESTSFML2.6.2\\Gamemulti.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-03T15:12:34.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Start2.h",
+              "DocumentMoniker": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Start2.h",
+              "RelativeDocumentMoniker": "TESTSFML2.6.2\\Start2.h",
+              "ToolTip": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Start2.h",
+              "RelativeToolTip": "TESTSFML2.6.2\\Start2.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-03T15:05:32.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "mapwindow.cpp",
+              "DocumentMoniker": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\mapwindow.cpp",
+              "RelativeDocumentMoniker": "TESTSFML2.6.2\\mapwindow.cpp",
+              "ToolTip": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\mapwindow.cpp",
+              "RelativeToolTip": "TESTSFML2.6.2\\mapwindow.cpp",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2025-11-01T08:02:22.182Z",
+              "WhenOpened": "2025-11-02T21:34:46.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "mapwindow.h",
+              "DocumentMoniker": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\mapwindow.h",
+              "RelativeDocumentMoniker": "TESTSFML2.6.2\\mapwindow.h",
+              "ToolTip": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\mapwindow.h",
+              "RelativeToolTip": "TESTSFML2.6.2\\mapwindow.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-02T21:34:43.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Start1.h",
+              "DocumentMoniker": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Start1.h",
+              "RelativeDocumentMoniker": "TESTSFML2.6.2\\Start1.h",
+              "ToolTip": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Start1.h",
+              "RelativeToolTip": "TESTSFML2.6.2\\Start1.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-02T20:34:54.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Game2.cpp",
+              "DocumentMoniker": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Game2.cpp",
+              "RelativeDocumentMoniker": "TESTSFML2.6.2\\Game2.cpp",
+              "ToolTip": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Game2.cpp",
+              "RelativeToolTip": "TESTSFML2.6.2\\Game2.cpp",
+              "ViewState": "AgIAAA4BAAAAAAAAAAAAAD0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-02T20:33:35.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "play.h",
+              "DocumentMoniker": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\play.h",
+              "RelativeDocumentMoniker": "TESTSFML2.6.2\\play.h",
+              "ToolTip": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\play.h",
+              "RelativeToolTip": "TESTSFML2.6.2\\play.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-02T20:20:56.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Start1.cpp",
+              "DocumentMoniker": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Start1.cpp",
+              "RelativeDocumentMoniker": "TESTSFML2.6.2\\Start1.cpp",
+              "ToolTip": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Start1.cpp",
+              "RelativeToolTip": "TESTSFML2.6.2\\Start1.cpp",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAkwF4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-02T20:34:37.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Game1.cpp",
+              "DocumentMoniker": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Game1.cpp",
+              "RelativeDocumentMoniker": "TESTSFML2.6.2\\Game1.cpp",
+              "ToolTip": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Game1.cpp",
+              "RelativeToolTip": "TESTSFML2.6.2\\Game1.cpp",
+              "ViewState": "AgIAAPUAAAAAAAAAAAAkwCIBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-02T20:33:24.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Game1.h",
+              "DocumentMoniker": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Game1.h",
+              "RelativeDocumentMoniker": "TESTSFML2.6.2\\Game1.h",
+              "ToolTip": "C:\\C\u002B\u002B\\Menu\\TESTSFML2.6.2\\Game1.h",
+              "RelativeToolTip": "TESTSFML2.6.2\\Game1.h",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAADAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-02T20:32:04.54Z",
               "EditorCaption": ""
             }
           ]

@@ -6,6 +6,8 @@
 #include "mapwindow.h"
 #include "windowLevel.h"
 #include "volume.h"
+#include "Start1.h"
+#include"Game1.h"
 using namespace sf;
 using namespace std;
 
@@ -49,8 +51,8 @@ void Single() {
                     nhacthtsu.play();
                     int pick = singleMenu.MainSingleMenuPressed();
                     if (pick == 0) {
+                        Level(pick);
                         Single.setVisible(false);
-                        Level(); // HEREEEEEEEEEEEEEEEEEEEEEEEEEE
                         Single.setVisible(true);
                         Single.requestFocus();
                         Single.clear();
@@ -59,8 +61,9 @@ void Single() {
                         Single.display();
                     }
                     if (pick == 1) {
+                        Level(pick);
                         Single.setVisible(false);
-                        Level(); // HEREEEEEEEEEEEEEEEEEEEEEEEEEE
+                    
                         Single.setVisible(true);
                         Single.requestFocus();
                         Single.clear();
@@ -69,8 +72,9 @@ void Single() {
                         Single.display();
                     }
                     if (pick == 2) {
+                        Level(pick);
                         Single.setVisible(false);
-                        Level(); // HEREEEEEEEEEEEEEEEEEEEEEEEEEE
+                       
                         Single.setVisible(true);
                         Single.requestFocus();
                         Single.clear();
@@ -78,6 +82,7 @@ void Single() {
                         singleMenu.draw(Single);
                         Single.display();
                     }
+                  
                 }
             }
         }
